@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>My VR Dream House</title>
+    <script src="https://aframe.io/releases/1.4.2/aframe.min.js"></script>
+  </head>
+
+  <body>
+    <a-scene>
+
+      <!-- Camera -->
+      <a-entity position="0 1.6 5">
+        <a-camera></a-camera>
+      </a-entity>
+
+      <!-- Lights -->
+      <a-light type="ambient" intensity="0.6"></a-light>
+      <a-light type="point" position="0 5 0" intensity="1"></a-light>
+
+      <!-- Ground -->
+      <a-plane rotation="-90 0 0" width="30" height="30" color="#7BC8A4"></a-plane>
+
+      <!-- ================= LIVING ROOM ================= -->
+      <!-- Walls -->
+      <a-box position="-6 1.5 -5" width="6" height="3" depth="0.2" color="#ECECEC"></a-box>
+      <a-box position="-3 1.5 -8" width="0.2" height="3" depth="6" color="#ECECEC"></a-box>
+      <a-box position="-9 1.5 -8" width="0.2" height="3" depth="6" color="#ECECEC"></a-box>
+
+      <!-- TV -->
+      <a-box position="-6 1.5 -7.8" width="2" height="1" depth="0.1" color="black"></a-box>
+
+      <!-- AC -->
+      <a-box position="-6 2.7 -7.8" width="2" height="0.4" depth="0.4" color="white"></a-box>
+
+      <!-- Sofa -->
+      <a-box position="-6 0.5 -6" width="2.5" height="0.6" depth="1" color="brown"></a-box>
+
+      <!-- Table -->
+      <a-box position="-6 0.3 -5" width="1" height="0.3" depth="1" color="#654321"></a-box>
+
+      <!-- ================= BEDROOM ================= -->
+      <!-- Walls -->
+      <a-box position="0 1.5 -5" width="6" height="3" depth="0.2" color="#DDEEFF"></a-box>
+      <a-box position="3 1.5 -8" width="0.2" height="3" depth="6" color="#DDEEFF"></a-box>
+      <a-box position="-3 1.5 -8" width="0.2" height="3" depth="6" color="#DDEEFF"></a-box>
+
+      <!-- Bed -->
+      <a-box position="0 0.5 -6" width="2.5" height="0.5" depth="1.5" color="gray"></a-box>
+
+      <!-- Table -->
+      <a-box position="2 0.5 -6" width="1" height="0.7" depth="0.6" color="brown"></a-box>
+
+      <!-- AC -->
+      <a-box position="0 2.7 -7.8" width="2" height="0.4" depth="0.4" color="white"></a-box>
+
+      <!-- ================= KITCHEN ================= -->
+      <!-- Walls -->
+      <a-box position="6 1.5 -5" width="6" height="3" depth="0.2" color="#FFF2CC"></a-box>
+      <a-box position="9 1.5 -8" width="0.2" height="3" depth="6" color="#FFF2CC"></a-box>
+      <a-box position="3 1.5 -8" width="0.2" height="3" depth="6" color="#FFF2CC"></a-box>
+
+      <!-- Fridge -->
+      <a-box position="5 1 -7" width="1" height="2" depth="1" color="silver"></a-box>
+
+      <!-- Stove -->
+      <a-box position="6.5 0.5 -7" width="1.5" height="0.5" depth="1" color="black"></a-box>
+
+      <!-- Sink -->
+      <a-box position="8 0.5 -7" width="1.5" height="0.5" depth="1" color="#AAAAFF"></a-box>
+
+      <!-- Cabinets -->
+      <a-box position="6.5 2 -7" width="3" height="1" depth="0.5" color="#CC9966"></a-box>
+
+      <!-- ================= DECOR ================= -->
+      <!-- Plant -->
+      <a-cylinder position="0 0.5 -3" radius="0.3" height="1" color="green"></a-cylinder>
+
+      <!-- Door -->
+      <a-box position="-3 1 -2" width="1" height="2" depth="0.1" color="brown"></a-box>
+
+    </a-scene>
+  </body>
+</html>
